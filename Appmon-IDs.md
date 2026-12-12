@@ -1,151 +1,151 @@
 |**ID**|**Appmon**|
 :--|:--|
-|001|Gatchmon|
-|002|Callmon|
-|003|Mailmon|
-|004|Tweetmon / Tsubumon|
-|005|Gengomon|
-|006|Addmon|
-|007|Reviewmon|
-|008|Setmon|
-|009|Messemon|
-|010|Rocketmon|
-|011|Navimon|
-|012|Jetmon|
-|013|Resshamon|
-|014|Weathermon|
-|015|Compassmon|
-|016|Yadomon|
-|017|Newsmon|
-|018|Protecmon|
-|019|Hackmon|
-|020|Batterimon|
-|021|Pekomon|
-|022|Pokomon|
-|023|Copipemon|
-|024|Savemon|
-|025|Kabemon|
-|026|Ecomon|
-|027|Pipomon|
-|028|Drawmon|
-|029|Tellermon|
-|030|Musimon|
-|031|Perorimon|
-|032|Dogamon|
-|033|Dressmon|
-|034|Bookmon|
-|035|Gashamon|
-|036|Luckmon|
-|037|Trickmon|
-|038|Dicemon|
-|039|Cookmon|
-|040|Virusmon|
-|041|Sleepmon|
-|042|Musclemon|
-|043|Aidmon|
-|044|Moneymon|
-|045|Spamon|
-|046|Supplemon|
-|047|Dopemon|
-|048|Auctiomon|
-|049|Kakeimon|
-|050|Kaimon|
-|051|Jishomon|
-|052|Cameramon|
-|053|Recomon|
-|054|Calcumon|
-|055|Gomimon|
-|056|Mirrormon|
-|057|Lightmon|
-|058|Clockmon|
-|059|Diarimon|
-|060|Calendarmon|
-|061|Onpamon|
-|062|Dokamon|
-|063|Shotmon|
-|064|Cardmon|
-|065|Roleplaymon|
-|066|Puzzlemon|
-|067|Dancemon|
-|068|Racemon|
-|069|DoGatchmon|
-|070|Sociamon|
-|071|Gossipmon|
-|072|Sukasimon|
-|073|Tripmon|
-|074|Weatherdramon|
-|075|Raidramon|
-|076|Dezipmon|
-|077|Mienumon|
-|078|Warpmon|
-|079|Effecmon|
-|080|Tarotmon|
-|081|Coordemon|
-|082|Mediamon|
-|083|Vegasmon|
-|084|Dreamon|
-|085|Medicmon|
-|086|Docmon|
-|087|Consulmon|
-|088|Libramon|
-|089|Timemon|
-|090|Roamon|
-|091|Scopemon|
-|092|Craftmon|
-|093|Sakusimon|
-|094|Dosukomon|
-|095|Bramon|
-|096|Coachmon|
-|097|Uratechmon|
-|098|Globemon|
-|099|Charismon|
-|100|Damedamon|
-|101|Satellamon|
-|102|Cometmon|
-|103|Revivemon|
-|104|Warudamon|
-|105|Entermon|
-|106|Biomon|
-|107|Beautymon|
-|108|Fakemon|
-|109|Oujamon|
-|110|Gaiamon|
-|111|Hadesmon|
-|112|Poseidomon|
-|113|Ouranosmon|
-|114|Deusmon|
-|115|Kosomon|
-|116|Tutomon|
-|117|Mcmon|
-|118|Denpamon|
-|119|Jammingmon|
-|120|Onmon|
-|121|Offmon|
-|122|Logimon|
-|123|Logamon|
-|124|Bootmon|
-|125|Shutmon|
-|126|Rebootmon|
-|127|Tapmon (blue / social)|
-|128|Tapmon (green / navi)|
-|129|Tapmon (yellow / system)|
-|130|Tapmon (red / entertainment)|
-|131|Tapmon (pink / life)|
-|132|Tapmon (purple / tool)|
-|133|Tapmon (orange / game)|
-|134|Flickmon (blue / social)|
-|135|Flickmon (green / navi)|
-|136|Flickmon (yellow / system)|
-|137|Flickmon (red / entertainment)|
-|138|Flickmon (pink / life)|
-|139|Flickmon (purple / tool)|
-|140|Flickmon (orange / game)|
-|141|Swipemon (blue / social)|
-|142|Swipemon (green / navi)|
-|143|Swipemon (yellow / system)|
-|144|Swipemon (red / entertainment)|
-|145|Swipemon (pink / life)|
-|146|Swipemon (purple / tool)|
-|147|Swipemon (orange / game)|
+|001|[Gatchmon](https://digimon.net/appmon_en/detail.php?id=1)|
+|002|[Callmon](https://digimon.net/appmon_en/detail.php?id=2)|
+|003|[Mailmon](https://digimon.net/appmon_en/detail.php?id=3)|
+|004|[Tweetmon / Tsubumon](https://digimon.net/appmon_en/detail.php?id=4)|
+|005|[Gengomon](https://digimon.net/appmon_en/detail.php?id=5)|
+|006|[Addmon](https://digimon.net/appmon_en/detail.php?id=6)|
+|007|[Reviewmon](https://digimon.net/appmon_en/detail.php?id=7)|
+|008|[Setmon](https://digimon.net/appmon_en/detail.php?id=8)|
+|009|[Messemon](https://digimon.net/appmon_en/detail.php?id=9)|
+|010|[Rocketmon](https://digimon.net/appmon_en/detail.php?id=11)|
+|011|[Navimon](https://digimon.net/appmon_en/detail.php?id=12)|
+|012|[Jetmon](https://digimon.net/appmon_en/detail.php?id=13)|
+|013|[Resshamon](https://digimon.net/appmon_en/detail.php?id=14)|
+|014|[Weathermon](https://digimon.net/appmon_en/detail.php?id=15)|
+|015|[Compassmon](https://digimon.net/appmon_en/detail.php?id=16)|
+|016|[Yadomon](https://digimon.net/appmon_en/detail.php?id=17)|
+|017|[Newsmon](https://digimon.net/appmon_en/detail.php?id=18)|
+|018|[Protecmon](https://digimon.net/appmon_en/detail.php?id=32)|
+|019|[Hackmon](https://digimon.net/appmon_en/detail.php?id=33)|
+|020|[Batterimon](https://digimon.net/appmon_en/detail.php?id=34)|
+|021|[Pekomon](https://digimon.net/appmon_en/detail.php?id=35)|
+|022|[Pokomon](https://digimon.net/appmon_en/detail.php?id=36)|
+|023|[Copipemon](https://digimon.net/appmon_en/detail.php?id=37)|
+|024|[Savemon](https://digimon.net/appmon_en/detail.php?id=38)|
+|025|[Kabemon](https://digimon.net/appmon_en/detail.php?id=39)|
+|026|[Ecomon](https://digimon.net/appmon_en/detail.php?id=40)|
+|027|[Pipomon](https://digimon.net/appmon_en/detail.php?id=41)|
+|028|[Drawmon](https://digimon.net/appmon_en/detail.php?id=52)|
+|029|[Tellermon](https://digimon.net/appmon_en/detail.php?id=53)|
+|030|[Musimon](https://digimon.net/appmon_en/detail.php?id=54)|
+|031|[Perorimon](https://digimon.net/appmon_en/detail.php?id=55)|
+|032|[Dogamon](https://digimon.net/appmon_en/detail.php?id=56)|
+|033|[Dressmon](https://digimon.net/appmon_en/detail.php?id=57)|
+|034|[Bookmon](https://digimon.net/appmon_en/detail.php?id=58)|
+|035|[Gashamon](https://digimon.net/appmon_en/detail.php?id=59)|
+|036|[Luckmon](https://digimon.net/appmon_en/detail.php?id=60)|
+|037|[Trickmon](https://digimon.net/appmon_en/detail.php?id=61)|
+|038|[Dicemon](https://digimon.net/appmon_en/detail.php?id=62)|
+|039|[Cookmon](https://digimon.net/appmon_en/detail.php?id=63)|
+|040|[Virusmon](https://digimon.net/appmon_en/detail.php?id=64)|
+|041|[Sleepmon](https://digimon.net/appmon_en/detail.php?id=65)|
+|042|[Musclemon](https://digimon.net/appmon_en/detail.php?id=66)|
+|043|[Aidmon](https://digimon.net/appmon_en/detail.php?id=67)|
+|044|[Moneymon](https://digimon.net/appmon_en/detail.php?id=68)|
+|045|[Spamon](https://digimon.net/appmon_en/detail.php?id=69)|
+|046|[Supplemon](https://digimon.net/appmon_en/detail.php?id=70)|
+|047|[Dopemon](https://digimon.net/appmon_en/detail.php?id=71)|
+|048|[Auctiomon](https://digimon.net/appmon_en/detail.php?id=72)|
+|049|[Kakeimon](https://digimon.net/appmon_en/detail.php?id=73)|
+|050|[Kaimon](https://digimon.net/appmon_en/detail.php?id=74)|
+|051|[Jishomon](https://digimon.net/appmon_en/detail.php?id=75)|
+|052|[Cameramon](https://digimon.net/appmon_en/detail.php?id=21)|
+|053|[Recomon](https://digimon.net/appmon_en/detail.php?id=22)|
+|054|[Calcumon](https://digimon.net/appmon_en/detail.php?id=23)|
+|055|[Gomimon](https://digimon.net/appmon_en/detail.php?id=24)|
+|056|[Mirrormon](https://digimon.net/appmon_en/detail.php?id=25)|
+|057|[Lightmon](https://digimon.net/appmon_en/detail.php?id=26)|
+|058|[Watchmon](https://digimon.net/appmon_en/detail.php?id=27)|
+|059|[Diarimon](https://digimon.net/appmon_en/detail.php?id=28)|
+|060|[Calendarmon](https://digimon.net/appmon_en/detail.php?id=29)|
+|061|[Onpamon](https://digimon.net/appmon_en/detail.php?id=30)|
+|062|[Dokamon](https://digimon.net/appmon_en/detail.php?id=45)|
+|063|[Shotmon](https://digimon.net/appmon_en/detail.php?id=46)|
+|064|[Cardmon](https://digimon.net/appmon_en/detail.php?id=47)|
+|065|[Roleplaymon](https://digimon.net/appmon_en/detail.php?id=48)|
+|066|[Puzzlemon](https://digimon.net/appmon_en/detail.php?id=49)|
+|067|[Dancemon](https://digimon.net/appmon_en/detail.php?id=50)|
+|068|[Racemon](https://digimon.net/appmon_en/detail.php?id=51)|
+|069|[DoGatchmon](https://digimon.net/appmon_en/detail.php?id=78)|
+|070|[Sociamon](https://digimon.net/appmon_en/detail.php?id=79)|
+|071|[Gossipmon](https://digimon.net/appmon_en/detail.php?id=80)|
+|072|[Sukasimon](https://digimon.net/appmon_en/detail.php?id=81)|
+|073|[Tripmon](https://digimon.net/appmon_en/detail.php?id=82)|
+|074|[Weatherdramon](https://digimon.net/appmon_en/detail.php?id=83)|
+|075|[Raidramon](https://digimon.net/appmon_en/detail.php?id=88)|
+|076|[Dezipmon](https://digimon.net/appmon_en/detail.php?id=89)|
+|077|[Mienumon](https://digimon.net/appmon_en/detail.php?id=90)|
+|078|[Warpmon](https://digimon.net/appmon_en/detail.php?id=91)|
+|079|[Effecmon](https://digimon.net/appmon_en/detail.php?id=97)|
+|080|[Tarotmon](https://digimon.net/appmon_en/detail.php?id=98)|
+|081|[Coordemon](https://digimon.net/appmon_en/detail.php?id=99)|
+|082|[Mediamon](https://digimon.net/appmon_en/detail.php?id=100)|
+|083|[Vegasmon](https://digimon.net/appmon_en/detail.php?id=101)|
+|084|[Dreamon](https://digimon.net/appmon_en/detail.php?id=102)|
+|085|[Medicmon](https://digimon.net/appmon_en/detail.php?id=103)|
+|086|[Docmon](https://digimon.net/appmon_en/detail.php?id=104)|
+|087|[Consulmon](https://digimon.net/appmon_en/detail.php?id=105)|
+|088|[Libramon](https://digimon.net/appmon_en/detail.php?id=106)|
+|089|[Timemon](https://digimon.net/appmon_en/detail.php?id=84)|
+|090|[Roamon](https://digimon.net/appmon_en/detail.php?id=85)|
+|091|[Scopemon](https://digimon.net/appmon_en/detail.php?id=86)|
+|092|[Craftmon](https://digimon.net/appmon_en/detail.php?id=87)|
+|093|[Sakusimon](https://digimon.net/appmon_en/detail.php?id=92)|
+|094|[Dosukomon](https://digimon.net/appmon_en/detail.php?id=93)|
+|095|[Bramon](https://digimon.net/appmon_en/detail.php?id=94)|
+|096|[Coachmon](https://digimon.net/appmon_en/detail.php?id=95)|
+|097|[Uratechmon](https://digimon.net/appmon_en/detail.php?id=96)|
+|098|[Globemon](https://digimon.net/appmon_en/detail.php?id=107)|
+|099|[Charismon](https://digimon.net/appmon_en/detail.php?id=108)|
+|100|[Damedamon](https://digimon.net/appmon_en/detail.php?id=109)|
+|101|[Satellamon](https://digimon.net/appmon_en/detail.php?id=110)|
+|102|[Cometmon](https://digimon.net/appmon_en/detail.php?id=111)|
+|103|[Revivemon](https://digimon.net/appmon_en/detail.php?id=115)|
+|104|[Warudamon](https://digimon.net/appmon_en/detail.php?id=116)|
+|105|[Entermon](https://digimon.net/appmon_en/detail.php?id=118)|
+|106|[Biomon](https://digimon.net/appmon_en/detail.php?id=119)|
+|107|[Beautymon](https://digimon.net/appmon_en/detail.php?id=120)|
+|108|[Fakemon](https://digimon.net/appmon_en/detail.php?id=114)|
+|109|[Oujamon](https://digimon.net/appmon_en/detail.php?id=117)|
+|110|[Gaiamon](https://digimon.net/appmon_en/detail.php?id=122)|
+|111|[Hadesmon](https://digimon.net/appmon_en/detail.php?id=123)|
+|112|[Poseidomon](https://digimon.net/appmon_en/detail.php?id=124)|
+|113|[Ouranosmon](https://digimon.net/appmon_en/detail.php?id=125)|
+|114|[Deusmon](https://digimon.net/appmon_en/detail.php?id=126)|
+|115|[Kosomon](https://digimon.net/appmon_en/detail.php?id=10)|
+|116|[Tutomon](https://digimon.net/appmon_en/detail.php?id=19)|
+|117|[Mcmon](https://digimon.net/appmon_en/detail.php?id=20)|
+|118|[Denpamon](https://digimon.net/appmon_en/detail.php?id=42)|
+|119|[Jammingmon](https://digimon.net/appmon_en/detail.php?id=31)|
+|120|[Onmon](https://digimon.net/appmon_en/detail.php?id=43)|
+|121|[Offmon](https://digimon.net/appmon_en/detail.php?id=44)|
+|122|[Logimon](https://digimon.net/appmon_en/detail.php?id=76)|
+|123|[Logamon](https://digimon.net/appmon_en/detail.php?id=77)|
+|124|[Bootmon](https://digimon.net/appmon_en/detail.php?id=112)|
+|125|[Shutmon](https://digimon.net/appmon_en/detail.php?id=113)|
+|126|[Rebootmon](https://digimon.net/appmon_en/detail.php?id=121)|
+|127|[Tapmon](https://digimon.net/appmon_en/detail.php?id=127) (Social / Blue)|
+|128|[Tapmon](https://digimon.net/appmon_en/detail.php?id=128) (Navi / Green)|
+|129|[Tapmon](https://digimon.net/appmon_en/detail.php?id=130) (System / Yellow)|
+|130|[Tapmon](https://digimon.net/appmon_en/detail.php?id=132) (Entertainment / Red)|
+|131|[Tapmon](https://digimon.net/appmon_en/detail.php?id=133) (Life / Pink)|
+|132|[Tapmon](https://digimon.net/appmon_en/detail.php?id=129) (Tool / Purple)|
+|133|[Tapmon](https://digimon.net/appmon_en/detail.php?id=131) (Game / Orange)|
+|134|[Flickmon](https://digimon.net/appmon_en/detail.php?id=134) (Social / Blue)|
+|135|[Flickmon](https://digimon.net/appmon_en/detail.php?id=135) (Navi / Green)|
+|136|[Flickmon](https://digimon.net/appmon_en/detail.php?id=137) (System / Yellow)|
+|137|[Flickmon](https://digimon.net/appmon_en/detail.php?id=139) (Entertainment / Red)|
+|138|[Flickmon](https://digimon.net/appmon_en/detail.php?id=140) (Life / Pink)|
+|139|[Flickmon](https://digimon.net/appmon_en/detail.php?id=136) (Tool / Purple)|
+|140|[Flickmon](https://digimon.net/appmon_en/detail.php?id=138) (Game / Orange)|
+|141|[Swipemon](https://digimon.net/appmon_en/detail.php?id=141) (Social / Blue)|
+|142|[Swipemon](https://digimon.net/appmon_en/detail.php?id=142) (Navi / Green)|
+|143|[Swipemon](https://digimon.net/appmon_en/detail.php?id=144) (System / Yellow)|
+|144|[Swipemon](https://digimon.net/appmon_en/detail.php?id=146) (Entertainment / Red)|
+|145|[Swipemon](https://digimon.net/appmon_en/detail.php?id=147) (Life / Pink)|
+|146|[Swipemon](https://digimon.net/appmon_en/detail.php?id=143) (Tool / Purple)|
+|147|[Swipemon](https://digimon.net/appmon_en/detail.php?id=145) (Game / Orange)|
 
 Thanks to [Theigno from WithTheWill forums](https://withthewill.net/threads/digimon-universe-applimonsters-3ds-all-models-now-with-hq-renders.16483/).
